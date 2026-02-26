@@ -1,0 +1,17 @@
+# Entornos virtuales
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Instaladores grandes
+Miniconda3-latest-Linux-x86_64.sh
+
+# Archivos del sistema
+.DS_Store
+
+Miniconda3-latest-Linux-x86_64.sh
+*.mp4
+__pycache__/
